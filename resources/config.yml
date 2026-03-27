@@ -1,0 +1,13 @@
+# ×------------------------------------------------------×
+#       Plugin By iTzDarkoPvP Dev
+#                Versión : 1.0.0
+#          Version de api: 2.0.0
+#     Apis compatibles: 1.0.0, 2.0.0
+# ×------------------------------------------------------×
+
+# Entrada de rangos personalizable
+
+rango-mensajes:
+  VIP: "§l§bVIP §l§8| §r§b{player} §fha entrado al servidor"
+  Admin: "§c§lADMIN §8| §r§c{player} §fse ha conectado"
+  YouTuber: "§6§lYT §8| §r§e{player} §fha llegado con estilo"
